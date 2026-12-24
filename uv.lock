@@ -171,15 +171,15 @@ wheels = [
 
 [[package]]
 name = "eventspype"
-version = "1.1.0"
+version = "1.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "async-timeout" },
     { name = "graphviz" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e3/10/9f5d26876dd1dbbbb519c0ab912be0ee0ceb0ef55a37d17b0fd44c0b79f7/eventspype-1.1.0.tar.gz", hash = "sha256:5c3a05892d68e06108962fd21d9d5bfc6f715ae4c8e9ea4b22ef7c747e7429ef", size = 80852, upload-time = "2026-03-20T19:18:08.249Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/8f/30/995cbf64977629b711975402f2e246b6dec8c78869d3380c46127b7cb5e2/eventspype-1.4.2.tar.gz", hash = "sha256:7125bc6ab4db3e3b8d3e690e0ae9b4f6ef969e8c2211969212ce17941ce80c51", size = 114059, upload-time = "2026-06-19T13:49:31.035Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/da/9f/8d018f57a55e7cd6c055aa22c68d1498cc9f5b5d393ca7bc8dec3bf41cb1/eventspype-1.1.0-py3-none-any.whl", hash = "sha256:4b01897d5fb56c90b003f6876c2b79ee9674c2b0a6e9f958bda75ecc2c1fa2ff", size = 22074, upload-time = "2026-03-20T19:18:09.219Z" },
+    { url = "https://files.pythonhosted.org/packages/a0/8e/60dc471d17dad5796ec2ba5bc296eaa1d4c7f1de7ffca5625530732fb7e4/eventspype-1.4.2-py3-none-any.whl", hash = "sha256:d8ea9648a82b1b51a4ae02784d93441bea1250b3cc9949466230138a0963e13f", size = 32618, upload-time = "2026-06-19T13:49:29.942Z" },
 ]
 
 [[package]]
